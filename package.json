@@ -1,0 +1,33 @@
+{
+  "name": "personal_portfolio_new_version",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monishgowdags25-byte/Personal_Portfolio_New_version.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/monishgowdags25-byte/Personal_Portfolio_New_version/issues"
+  },
+  "homepage": "https://github.com/monishgowdags25-byte/Personal_Portfolio_New_version#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "lucide-react": "^1.88.0",
+    "mongodb": "^7.10.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

@@ -1,21 +1,36 @@
-# Monish Gowda GS · Portfolio
+# Monish Gowda GS portfolio
 
-An interactive portfolio built with React, Three.js, Express, Node.js, and MongoDB. The original portrait and résumé are used as local build assets.
+A React and Three.js portfolio with a scroll-driven 3D helix and an Express API. The supplied portrait is served as WebP and the original résumé is available as a PDF download.
 
-## Run locally
+## Install and develop
 
-Use Node.js 24 and npm.
+Use Node.js 22.12 or later.
 
 ```sh
 npm ci
+npm start
+```
+
+In a second terminal, run `npm run dev` and visit `http://localhost:5173`. Vite proxies API requests to Express on port 3001.
+
+## Production
+
+```sh
 npm run build
 npm start
 ```
 
-The app and API are served on port 3000 by default. Set `PORT` to change it. For frontend development, start the API on port 3000 and run `npm run dev` in a second terminal. Vite proxies API requests to Express.
+Express binds to `0.0.0.0:3001` by default and serves the production assets and `GET /api/portfolio`. Set `PORT` to change the production listener. Keep port 3001 for the default development proxy.
 
-## Use MongoDB
+## MongoDB
 
-Set `MONGODB_URI` in the environment or a local `.env` file before running `npm start`. Use a MongoDB user with read and write access to the portfolio database. Set `MONGODB_DATABASE` to override the default database name, `monish_portfolio`.
+Supply a connection string through the environment or your deployment’s secret store. For local development with MongoDB running on the default port:
 
-On the first run, the server seeds the `portfolios` collection with a document whose ID is `monish`. Subsequent starts preserve that document. The frontend reads it through `GET /api/portfolio`. Run without a MongoDB URI to use the bundled résumé-based content.
+```sh
+MONGODB_URI='mongodb://127.0.0.1:27017' MONGODB_DB='portfolio' npm start
+curl -i http://localhost:3001/api/portfolio
+```
+
+The server uses an insert-only upsert for the `monish-gowda-gs` document in the `portfolio` collection. Restarting the server preserves stored content. The API reports its source in `X-Portfolio-Source` (`mongodb` or `bundled`). Without a working database, it uses `src/content.json`. The React app also carries that content so it can render when the API is unavailable.
+
+To verify persistence on a connected test database, start the app, confirm the MongoDB source header, edit a field on the seeded document through MongoDB, and restart. Confirm the edit still appears through the API.

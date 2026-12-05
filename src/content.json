@@ -1,0 +1,48 @@
+{
+  "name": "Monish Gowda GS",
+  "role": "Aspiring Software Engineer",
+  "education": "Computer Science and Business Systems student at PES College of Engineering, Mandya",
+  "email": "geethamonishivu@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/monish-gowda-7059ab2a7",
+  "github": "https://github.com/monishgowdags25-byte",
+  "projects": [
+    {
+      "id":"medical","name":"MedSimplify AI","category":"Healthcare · Applied AI",
+      "summary":"A multilingual assistant that makes prescriptions and medical reports easier to understand.",
+      "problem":"Medical terminology and language barriers can make prescriptions and reports difficult to understand.",
+      "features":["Prescription analysis and medical report simplification","OpenAI integration to explain complex medical information","Multilingual support for more accessible healthcare guidance"],
+      "stack":["MERN","OpenAI API"],
+      "outcome":"Presented the MedSimplify AI research paper at the 18th International Conference on Science & Innovative Engineering in 2026."
+    },
+    {
+      "id":"civic","name":"Bharat Nirmaan","category":"Civic technology",
+      "summary":"A responsive portal for discovering government schemes and public services.",
+      "problem":"Finding relevant government schemes and public services can be difficult when information is scattered.",
+      "features":["Search and filtering for schemes and services","User authentication","Optimized SQL operations for data management"],
+      "stack":["React","Node.js","SQL"]
+    },
+    {
+      "id":"chess","name":"Chaduranga","category":"Tournament software",
+      "summary":"A full-stack tool for organizing chess tournaments, automating pairings, and tracking standings.",
+      "problem":"Manual pairings, scheduling, and standings create extra work for tournament organizers.",
+      "features":["Player and arbiter management","Tournament creation and match scheduling","Automated Swiss round pairings and live standings","REST APIs and a database schema for tournament data and results"],
+      "stack":["MongoDB","Express.js","React","Node.js"],
+      "outcome":"The research paper, Chaduranga: An Automated Chess Tournament Management System, was accepted for publication in 2026."
+    }
+  ],
+  "skills": {
+    "Development":["Python","HTML","CSS","React.js","MERN","MongoDB"],
+    "Tools":["Git & GitHub","GitHub Copilot","VS Code","Antigravity","Excel","PowerPoint","Canva","Figma"],
+    "Collaboration":["Communication","Problem-solving","Project management","Teamwork & collaboration","Time management"]
+  },
+  "timeline": [
+    {"period":"2023–2027","kind":"Education","title":"B.E. in Computer Science and Business Systems","description":"PES College of Engineering, Mandya. CGPA listed in the résumé: 6.33."},
+    {"period":"2026","kind":"Research presentation","title":"MedSimplify AI","description":"Presented at the 18th International Conference on Science & Innovative Engineering."},
+    {"period":"2026","kind":"Accepted for publication","title":"Chaduranga research paper","description":"Chaduranga: An Automated Chess Tournament Management System was accepted for publication."},
+    {"period":"2025–2026","kind":"Certifications","title":"NPTEL courses","description":"Introduction to Database Management System (2025) and Data Analytics with Python (2026)."},
+    {"period":"Coursera","kind":"Certifications","title":"AI and computer networks","description":"Introduction to Artificial Intelligence (AI) and Computer Networks."},
+    {"period":"IEEE PESCE","kind":"Leadership","title":"Director of Editorial","description":"Secured the position of Director of Editorial at the IEEE PESCE Student Branch."},
+    {"period":"12th","kind":"Education","title":"Sadvidya P.U. College","description":"PCMB, Mandya."},
+    {"period":"10th","kind":"Education","title":"Manasa Education Trust","description":"Besagarahalli, Mandya."}
+  ]
+}
